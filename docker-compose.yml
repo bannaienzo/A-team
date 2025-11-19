@@ -1,0 +1,7 @@
+services:
+  app:
+    build: ./
+    volumes:
+      - .:/workdir
+    ports:
+      - 8002:8000
